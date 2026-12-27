@@ -1,0 +1,12 @@
+[
+  {
+    "question": "How does retrieval-augmented generation reduce hallucinations?",
+    "relevant_sources": ["rag", "retrieval"],
+    "expected_answer": "RAG grounds generation in externally retrieved documents, providing verifiable context and citations."
+  },
+  {
+    "question": "What are the advantages of hybrid search combining BM25 and dense embeddings?",
+    "relevant_sources": ["hybrid", "retrieval", "search"],
+    "expected_answer": "Hybrid search captures both exact keyword matches via BM25 and semantic similarity via dense vector embeddings."
+  }
+]
